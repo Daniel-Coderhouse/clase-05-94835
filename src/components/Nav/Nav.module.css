@@ -1,0 +1,21 @@
+.navbar {
+  display: flex;
+  background-color: rgb(255, 255, 255);
+  justify-content: space-around;
+  height: 150px;
+  align-items: center;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+ul {
+  display: flex;
+  justify-content: space-around;
+  list-style-type: none;
+  width: 100%;
+}
+
+ul li a {
+  color: brown;
+  text-decoration: none;
+}
